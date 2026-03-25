@@ -1,6 +1,7 @@
 #Superstore Sales Analysis Dashboard
 
 ##Project Overview
+
 This project involves creating a comprehensive, single-page executive dashboard using a Superstore Sales Dataset. 
 The goal is to provide business insights into sales performance, profitability, and customer behavior while utilizing advanced forecasting techniques.
 
